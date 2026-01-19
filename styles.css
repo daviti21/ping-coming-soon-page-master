@@ -1,0 +1,341 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+     
+} 
+
+.container{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    
+}
+
+.top, .bottom, .title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+ 
+   
+}
+
+.h1, .black, .toptxt, .formbox{
+    text-align: center;
+    margin: auto 0;
+}
+.h1{
+    color:#aaa7a7;
+}
+
+.black{
+    color:#141f29
+}
+
+.toptxt{
+    color: #1f1f1f
+}
+
+.formbox, #signup, #inputbox{
+     width: 100%;
+ 
+      
+}
+
+.formgrop{
+    display: flex;
+    flex-direction: column;
+}
+
+#input, #btn{
+    width: 350px;
+    height: 45px;
+    border-radius: 70px;
+}
+ 
+
+#input{
+     border: 2px solid #c6d3f4;
+     
+     
+}
+
+::placeholder{
+    padding: 2rem;
+  color:#e0e6fc;
+}
+
+#btn{
+    border: none;
+    background: #4d7bf3;
+    color: #fff;
+     
+    font-size: 0.9rem;
+}
+
+.ilustration{
+    width: 100px;
+   
+}
+
+.foot{
+     width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.icons{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foottxt{
+    color:#aeaeae;
+}
+
+i{
+    color: #4e7df4;
+    border: 2px solid #f0f3fe;
+    border-radius: 50%;
+    padding: 0.5rem;
+}
+
+#twitter{
+    margin: 0 1rem;
+ }
+
+.err-message{
+    color: red;
+    text-align: center;
+}
+
+ 
+@media screen and (max-width: 768px) {
+     
+    .container{
+        margin: 8rem auto 3rem;
+    }
+   .logo{
+    transform: scale(0.7);
+   }
+
+    .h1{
+        margin-top: 2rem;
+        font-size: 1.5rem;
+    }
+
+    .toptxt{
+        font-weight: 100;
+    }
+
+   .formbox,.toptxt{
+         margin-top: 1.5rem;
+    }
+
+    #btn{
+        margin-top: 0.8rem;
+        box-shadow: 0px 10px 10px #e3ebfb;
+    }
+
+    .ilustration{
+    width: 400px;
+    margin: 5.5rem auto;
+     
+}
+
+.err-message{
+    font-size: 0.8rem;
+}
+
+i{
+     padding: 1rem 1.2rem;
+     font-size: 1.3rem;
+}
+
+.foottxt{
+    margin-top: 1.5rem;
+    font-size: 0.8rem;
+}
+
+input{
+    padding-left: 1rem;
+    
+}
+
+      
+}
+
+@media screen and (max-width: 568px){
+.container{
+    width: 400px;
+}
+
+.h1{
+    font-size: 1.35rem;
+}
+
+.toptxt{
+    font-size: 0.9rem;
+}
+
+#input, #btn{
+    width: 320px;
+    height: 40px;
+    
+}
+
+.err-message{
+    font-size: 0.7rem;
+}
+
+i{
+     padding: 0.9rem 1.1rem;
+     font-size: 1.1rem;
+}
+}
+
+@media screen and (max-width: 411px){
+.container, .ilustration{
+    width: 330px;
+}
+
+.logo{
+    transform: scale(0.6);
+}
+}
+
+@media screen and (max-width: 350px){
+.container, .ilustration{
+    width: 240px;
+}
+
+.h1{
+    font-size: 1.1rem;
+}
+
+.toptxt, #btn{
+    font-size: 0.8rem;
+}
+
+#input, #btn{
+    width: 200px;
+    height: 40px;
+    
+    
+}
+#input{
+    font-size: 0.7rem;
+}
+
+.err-message{
+    font-size: 0.6rem;
+}
+
+i{
+     padding: 0.7rem 0.9rem;
+     font-size: 1rem;
+}
+}
+@media screen and (min-width: 769px) {
+     
+    .container{
+        margin: 4rem auto 3rem;
+        width: 100%;
+    }
+
+    .formgrop{
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+        justify-content: center;
+      
+    }
+    #inputbox{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+       
+        width: 340px;
+    }
+
+   .logo{
+    transform: scale(0.8);
+   }
+
+    .h1{
+        margin-top: 2rem;
+        font-size: 2.8rem;
+    }
+
+    .toptxt{
+        font-weight: 100;
+    }
+
+   .formbox,.toptxt{
+         margin-top: 1.5rem;
+    }
+
+    #btn{
+        
+        box-shadow: 0px 10px 10px #e3ebfb;
+        width: 160px;
+          
+    }
+
+    .ilustration{
+    width: 700px;
+    margin: 5.5rem auto;
+    }
+.err-message{
+    font-size: 0.8rem;
+    text-align: start;
+    margin-bottom: -1.5rem;
+}
+
+i{
+     padding: 0.7rem 0.9rem;
+     font-size: 0.9rem;
+     
+}
+
+i:hover{
+         transform: scale(1.2);
+  
+}
+
+.foottxt{
+    margin-top: 1.5rem;
+    font-size: 0.8rem;
+}
+
+#input{
+    padding-left: 1rem;
+    width: 330px;
+    
+}
+
+#input, #btn{
+    height: 50px
+}
+
+      
+}
+
+ 
+
+
